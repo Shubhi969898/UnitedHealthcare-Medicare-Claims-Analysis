@@ -148,15 +148,6 @@ Developed a Python-based audit watchlist workflow to identify potential billing 
 [View Generative AI Project](./04_Generative_AI/)
 
 
-## Python Automation Deliverables
-
-The Python automation workflow processes cleaned Medicare claims data, evaluates six billing risk indicators, calculates provider risk scores and generates audit reports.
-
-- [Python Automation Script](./audit_watchlist.py)
-- [Provider Audit Watchlist](./audit_watchlist.csv)
-- [Audit Summary Report](./audit_summary.txt)
-
-
 
 ### How to Run the Automation
 
