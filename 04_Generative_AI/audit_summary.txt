@@ -1,0 +1,104 @@
+MEDICARE CLAIMS | WEEKLY AUDIT SCREEN (snapshot, not a fraud finding)
+Input: claims_clean.csv
+Claims: 135,392 | Providers: 1,353 | Reimbursed: $132,861,240.00
+Risk >=2: 158 providers | Total reimbursement to eligible providers: $66,164,640.00 (not identified loss)
+IP admissions: 9,551 | Readmissions: 313 | Overall rate: 3.2771%
+Median provider IP mean: $9,327.38
+Flag totals (distinct providers; categories overlap):
+F1: 90 providers; total provider spend $37,836,520.00
+F2: 46 providers; total provider spend $43,457,460.00
+F3: 834 providers; total provider spend $119,632,750.00
+F4: 26 providers; total provider spend $2,993,270.00
+F5: 16 providers; total provider spend $7,629,650.00
+F6: 41 providers; total provider spend $5,102,950.00
+
+Risk score distribution:
+risk_score
+0    479
+1    716
+2    138
+3     19
+4      1
+
+By beneficiary state code (not provider location; distinct providers overlap across states):
+State  claims  reimbursed  distinct_providers  eligible_providers  eligible_claims  eligible_spend  F1_providers  F2_providers  F3_providers  F4_providers  F5_providers  F6_providers
+    1    3192     2579310                  54                   8             1002         1284430             6             5            41             0             1             0
+   10   10473     7390190                 317                  75             2443         2500550            42            30           269             4             6            10
+   11    3145     4083080                  53                   8             2128         2110290             6             3            37             2             0             0
+   12     427      696200                  17                   5              149           48100             3             1            12             0             1             0
+   13     396      141630                  22                   5              145           52900             4             1            18             1             1             0
+   14    5725     7078500                 126                  28             3016         4774770            14            12           100             1             3             5
+   15    2704     2540140                  69                  17              595          541900            12             9            54             0             1             3
+   16    1221     1645950                  45                   4              515          448480             1             3            29             1             0             0
+   17    2527     2218240                  50                   8             1894         1575790             5             2            35             0             1             2
+   18    2819     3278540                  63                  16             1153         1647150            10             6            52             0             2             3
+   19    2797     1841120                  63                  12             1760          886130             6             3            33             1             0             6
+    2     195      144790                  15                   4              129           66500             2             1            13             1             1             0
+   20     647     1750780                  26                   9              390         1538100             6             2            21             1             0             0
+   21     943      948000                  51                  18              144          210010             9             7            42             2             3             2
+   22    2765     3633020                  77                  22             1605         1724440            14             9            60             1             1             0
+   23    4399     8463060                  81                  17             2173         6544630            12             6            69             1             2             3
+   24    2889     1487470                  44                   6               94          185330             3             2            28             2             0             0
+   25    1707      840310                  47                   6              112          153220             4             4            29             1             1             3
+   26    2947     2969780                  75                  10             1200         1409700             9             4            54             1             1             1
+   27     722      676640                  21                   8              390          440420             4             1            19             0             2             3
+   28     138      112070                  23                   1                3            1330             1             1            10             0             0             0
+   29    2460     1535360                  78                  18             1981         1237090            13             4            64             2             1             0
+    3    1615      898230                 168                  40              876          334790            21            14           134             5             6             6
+   30     984      651140                  28                   9              214          215580             7             2            22             1             0             0
+   31    5960     6838410                 106                  31             3913         4744350            22             9            90             1             3             1
+   32     490     1189080                  32                   4               13            8050             3             1            19             1             0             0
+   33    7840     7979850                 183                  42             2820         2595780            26            14           147             4             3             3
+   34    4646     3532780                  75                  23             2547         1576470             9             5            57             2             3            15
+   35     946     1077700                  17                   5              785          931500             4             3            12             0             0             0
+   36    6657     6025170                  77                  21             2923         3507250            16             8            60             0             1             2
+   37    2916     1331880                  45                   8             1435          575570             4             3            35             0             0             3
+   38    1500     2197150                  28                   6              394         1051740             2             0            25             3             2             0
+   39    5886     5240660                 105                  24             3247         2964260            16             8            81             0             3             0
+    4     906      884010                  40                   9              274          299920             5             3            31             0             0             3
+   41    1148     1183210                  16                   8             1001          509230             4             3            15             0             1             0
+   42    1743     2016900                  52                  16              797          533790            10             6            44             1             1             2
+   43     213       89030                  22                   3               46           38470             2             1            14             0             0             0
+   44    2414     3633820                  63                  18             1107         2463660            10             7            53             2             2             2
+   45   12286    10281790                 192                  26             6557         4754840            15             9           123             2             2             9
+   46     171      356730                  13                   2                8             700             1             0            10             0             1             0
+   47      78       67910                  13                   5               32            4790             3             2            11             0             0             0
+   49    3422     3470540                  51                  11             1186         2414290             6             5            35             2             1             3
+    5    5606     8210660                 223                  46             1316         3584640            24            14           164            10             4             8
+   50    1444     1921100                  51                  15              863          658300             9             1            43             3             3             2
+   51    1109      703620                  25                   7              569          517970             4             3            21             1             0             2
+   52    3091     2119820                  61                  15              582          852030             5             4            54             1             1             4
+   53     204      202530                  17                   1               35           25780             1             0            11             0             0             0
+   54    1213      767770                 203                  39              309          136540            18            13           162             4             2            11
+    6    1035     1078160                  36                   5               77           92310             3             2            31             1             0             0
+    7    3230     1287670                  59                  18              302          126050            10             6            54             2             1             0
+    8    1039     1437190                  23                   5              762         1227760             3             3            19             0             0             0
+    9     362      132550                  14                   5               20           36970             3             1            12             1             0             0
+
+--- READY-TO-PASTE PROVIDER-LEVEL PROMPT ---
+You are a Medicare claims audit analyst. Write a neutral evidence-based audit brief for each provider.
+F1: at least one OP claim strictly inside a valid IP stay for the same beneficiary.
+F2: at least one IP admission before that beneficiary's immediately preceding IP discharge (order by AdmissionDt, ClaimID).
+F3: at least one claim with exactly zero reimbursement.
+F4: mean IP reimbursement > twice the median of provider-level IP means.
+F5: >=20 IP admissions and 30-day readmission rate > twice the portfolio rate; readmission is 0-30 days after immediately previous IP discharge across providers; denominator all IP admissions.
+F6: an attending physician appears under >=3 distinct providers.
+Risk score = count of flags present, not anomaly count or evidence of wrongdoing.
+Benchmarks: median provider average all-claim reimbursement $366.73; median provider average IP claim $9,327.38; F4 threshold $18,654.76; overall 30-day readmission rate 3.2771%; F5 threshold 6.5543%.
+Worked examples (fictional, unrelated to actual providers):
+EXAMPLE-H: score 3; F1=1 (2 OP claims), F2=1 (1 overlap), F3=1 (4 zero payments); 100 claims; $80,000 total. Priority: High. Evidence: F1=2, F2=1, F3=4 claims. Possible explanations: separately payable services, transfer or date correction, denied/adjusted payments. Request itemized bills, stay records, remittance advice. No fraud conclusion.
+EXAMPLE-L: score 0; F1-F6=0; 40 claims; $10,000 total. Priority: Low. Evidence: no rule triggered; no proof of compliance. Possible explanations: no observed threshold breach. Request routine sample and coding/payment reconciliation if selected.
+For each row, return: Provider | Priority (Low=0, Medium=1-2, High=3-6) | Total reimbursement | Risk score | Flags + observed counts/rates/thresholds | Possible innocent explanations (hypotheses only) | Records to request.
+Use only supplied numbers; if unavailable write 'not provided'. Do not estimate suspicious dollar amounts, assume intent, or call providers fraudulent. These are screening flags and total provider spend is not identified loss. No patient-level data or dates of birth. Use the requested order; review and validate every number.
+Provider-level CSV (blank=no applicable value):
+Provider,claims,patients,total_reimbursed,avg_reimbursed,ip_admissions,readmissions,avg_ip_claim,f1_claims,f2_claims,f3_claims,max_attending_provider_links,F1,F2,F3,F4,F5,F6,risk_score,readmission_rate_pct
+PRV52569,56,48,233460,4168.928571,30,3,7633.333333,1,1,4,1,1,1,1,0,1,0,4,10.000000
+PRV53866,859,767,6097440,7098.300349,604,22,9944.536424,1,7,22,1,1,1,1,0,0,0,3,3.642384
+PRV52618,719,602,3498770,4866.161335,345,9,9806.318841,1,1,23,1,1,1,1,0,0,0,3,2.608696
+PRV53105,2979,1169,2895670,972.027526,216,12,9877.314815,7,2,112,1,1,1,1,0,0,0,3,5.555556
+PRV56573,3250,2552,2882340,886.873846,185,5,10675.891892,4,1,137,2,1,1,1,0,0,0,3,2.702703
+PRV52338,1551,689,1890210,1218.704062,152,7,10295.394737,6,4,62,1,1,1,1,0,0,0,3,4.605263
+PRV56460,248,217,1734740,6994.919355,154,11,11119.480519,0,1,13,1,0,1,1,0,1,0,3,7.142857
+PRV54766,202,184,1688960,8361.188119,139,6,11316.546763,1,3,5,2,1,1,1,0,0,0,3,4.316547
+PRV53275,350,295,1516690,4333.400000,135,4,10785.185185,0,1,6,3,0,1,1,0,0,1,3,2.962963
+PRV51073,143,105,1035020,7237.902098,90,7,11297.777778,0,3,6,1,0,1,1,0,1,0,3,7.777778
