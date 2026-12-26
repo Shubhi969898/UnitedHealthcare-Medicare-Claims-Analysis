@@ -156,9 +156,7 @@ The Python automation workflow processes cleaned Medicare claims data, evaluates
 - [Provider Audit Watchlist](./audit_watchlist.csv)
 - [Audit Summary Report](./audit_summary.txt)
 
-### Billing Risk Indicators Visualization
 
-![Billing Risk Indicators](./flags_by_type.png)
 
 ### How to Run the Automation
 
