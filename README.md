@@ -95,7 +95,7 @@ Developed a six-page interactive Power BI dashboard using data modeling, Power Q
 
 ### 6. Billing Anomalies and Audit Watchlist
 
-![Billing_Anomalies](./05_Dashboard_Screenshots/Billing_Anomalies And Audit_Watchlist.png)
+![Billing_Anomalies](./05_Dashboard_Screenshots/Billing_Anomalies_and_Audit_Watchlist.png)
 
 
 ## Part 3: Python Exploratory Data Analysis
