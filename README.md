@@ -28,6 +28,21 @@ The project combines SQL, Power BI, Python and Generative AI to transform health
 - Generative AI – Prompt engineering and audit reporting
 - GitHub – Project documentation and version control
 
+## Project Architecture
+
+```mermaid
+flowchart TD
+    A[Medicare Claims Dataset] --> B[SQL Analysis]
+    A --> C[Python Data Cleaning and EDA]
+    B --> D[Power BI Dashboards]
+    C --> D
+    B --> E[Generative AI and Automation]
+    C --> E
+    D --> F[Business Insights and Recommendations]
+    E --> F
+```
+
+
 ## Dataset Overview
 
 The project uses four primary healthcare data tables:
