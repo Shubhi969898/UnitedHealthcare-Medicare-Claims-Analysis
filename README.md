@@ -147,6 +147,12 @@ Developed a Python-based audit watchlist workflow to identify potential billing 
 
 [View Generative AI Project](./04_Generative_AI/)
 
+## Part 5: Leadership Insights and Recommendations
+
+Prepared an executive-level report summarizing key analytical findings, healthcare expenditure patterns, provider billing risks, strategic recommendations and an implementation roadmap for leadership.
+
+[View Leadership Insights Report](./06_Leadership_Insights/)
+
 ## Business Recommendations
 
 - Prioritize providers with multiple billing risk indicators for further review.
