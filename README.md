@@ -71,6 +71,33 @@ Developed a six-page interactive Power BI dashboard using data modeling, Power Q
 
 [View Dashboard Screenshots](./05_Dashboard_Screenshots/)
 
+## Power BI Dashboard Gallery
+
+### 1. Claims Overview
+
+![Claims Overview](./05_Dashboard_Screenshots/01_Claims_Overview.png)
+
+### 2. Patient Profile and Cost Drivers
+
+![Patient Profile](./05_Dashboard_Screenshots/02_Patient_Profile.png)
+
+### 3. Inpatient Care
+
+![Inpatient Care](./05_Dashboard_Screenshots/03_Inpatient_Care.png)
+
+### 4. Provider Performance
+
+![Provider Performance](./05_Dashboard_Screenshots/04_Provider_Performance.png)
+
+### 5. Physician Network
+
+![Physician Network](./05_Dashboard_Screenshots/05_Physician_Network.png)
+
+### 6. Billing Anomalies and Audit Watchlist
+
+![Billing Anomalies](./05_Dashboard_Screenshots/06_Billing_Anomalies.png)
+
+
 ## Part 3: Python Exploratory Data Analysis
 
 Conducted exploratory data analysis using Python and Jupyter Notebook.
