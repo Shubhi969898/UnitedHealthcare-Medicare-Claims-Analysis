@@ -70,3 +70,12 @@ Performed hypothesis analysis to evaluate relationships between selected healthc
 ## Business Impact
 
 The analysis provides a foundation for healthcare expenditure monitoring, identification of cost drivers and improved data-driven decision-making.
+
+## Supporting Datasets
+
+The Python EDA workflow generates the following analytical datasets:
+
+- claims_clean.csv – Cleaned inpatient and outpatient Medicare claims dataset.
+- provider_summary.csv – Aggregated provider-level analytical summary.
+
+Due to file size limitations and healthcare data privacy considerations, the complete cleaned claims dataset is available separately for authorized project evaluation.
