@@ -91,11 +91,11 @@ Developed a six-page interactive Power BI dashboard using data modeling, Power Q
 
 ### 5. Physician Network
 
-![Physician_Network](./05_Dashboard_Screenshots/Physician_Network.png)
+![Physician_Network](./05_Dashboard_Screenshots/Physician_network.png)
 
 ### 6. Billing Anomalies and Audit Watchlist
 
-![Billing_Anomalies](./05_Dashboard_Screenshots/Billing_Anomalies.png)
+![Billing_Anomalies](./05_Dashboard_Screenshots/Billing_Anomalies And Audit_Watchlist.png)
 
 
 ## Part 3: Python Exploratory Data Analysis
